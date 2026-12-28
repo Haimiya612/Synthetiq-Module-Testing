@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-module-testing",
   "name": "Synthetiq Module Testing",
   "enabled": true,
-  "publishedAtMs": 1798468387616,
+  "publishedAtMs": 1798469131515,
   "modules": [
     {
       "moduleId": "anizone-local-beta",
@@ -11,16 +11,16 @@
       "moduleIdentity": "LOCAL-ANIZONE-PROTOTYPE",
       "moduleIdentityNumber": 999999997,
       "contentType": "video",
-      "version": "0.1.0-beta.6",
+      "version": "0.1.0-beta.7",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Module-Testing/main/modules/anizone/anizone-0.1.0-beta.6.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Module-Testing/main/modules/anizone/anizone-0.1.0-beta.6.zip",
-      "sha256": "408d10608f9591c24b4efee564954acd2c31b607597b580448597a2133a110a2",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Module-Testing/main/modules/anizone/anizone-0.1.0-beta.7.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Module-Testing/main/modules/anizone/anizone-0.1.0-beta.7.zip",
+      "sha256": "8e234f0068d8ed6cc895bd9b66ff5b79598bd6310e6ecb482794e6a96079ad6f",
       "signature": "",
-      "publishedAtMs": 1798468068592,
+      "publishedAtMs": 1798469131515,
       "changelog": [
-        "Home: independent feed failures no longer blank other successful lanes; preview bounded to declared cap, native feed navigation retained.",
-        "Static and mocked tests passed; actual iOS import and native playback remain unverified. Only authorized media may be tested."
+        "Catalogue compatibility: documented response.body text fallback when existing text reader is absent or empty; missing artwork represented by an empty string. No redirect, endpoint or playback resolver changes.",
+        "Controlled offline tests passed; actual device and provider responses remain unverified. Only authorized media may be tested."
       ],
       "presentation": {
         "category": "Testing",
@@ -36,16 +36,16 @@
       "moduleIdentity": "LOCAL-ANIMEDUNYA-PROTOTYPE",
       "moduleIdentityNumber": 999999996,
       "contentType": "video",
-      "version": "0.1.0-beta.9",
+      "version": "0.1.0-beta.10",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Module-Testing/main/modules/animedunya/animedunya-0.1.0-beta.9.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Module-Testing/main/modules/animedunya/animedunya-0.1.0-beta.9.zip",
-      "sha256": "8ed7a3b1cc53e7aca2f8b7faf485a854c1deb55a7352299d5f5f67e198e0f535",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Module-Testing/main/modules/animedunya/animedunya-0.1.0-beta.10.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Module-Testing/main/modules/animedunya/animedunya-0.1.0-beta.10.zip",
+      "sha256": "0a5bc826221c615ffe7b60c5dad35ff64f2758effc27a80b3581b29b4fb9a36f",
       "signature": "",
-      "publishedAtMs": 1798468387616,
+      "publishedAtMs": 1798469131515,
       "changelog": [
-        "Use documented fetchv2 JSON response for existing catalogue metadata; accept one leading BOM; classify HTML, empty, and invalid JSON responses without storing or exposing raw body or retrying.",
-        "Device confirmed search failure with malformed JSON; response cause remains unverified. Native playback remains untested."
+        "Catalogue-only native JSON compatibility: documented body-reading redirect mode with strict known final-resource validation, same-response text fallback and empty artwork string. Existing HTML/media request handling remains no-follow.",
+        "Controlled offline tests passed; actual device and provider responses remain unverified. Only authorized media may be tested."
       ],
       "presentation": {
         "category": "Testing",
@@ -60,14 +60,14 @@
   "defaultModules": {},
   "defaultModulesSignature": "",
   "bundle": {
-    "version": 3,
+    "version": 4,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Module-Testing/main/bundles/Synthetiq-Module-Testing-Bundle-3.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Module-Testing/main/bundles/Synthetiq-Module-Testing-Bundle-3.zip",
-    "sha256": "270811c0d3b127099c998d24b06768ac62dbd5d5387548ca79c8ae98001ff53b",
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Module-Testing/main/bundles/Synthetiq-Module-Testing-Bundle-4.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Module-Testing/main/bundles/Synthetiq-Module-Testing-Bundle-4.zip",
+    "sha256": "d9c1038a1bf4dd93394a74077a921a65ac1593422c38f62d9f63361d133408ec",
     "signature": ""
   },
-  "testingIdentity": "anizone-local-beta:0.1.0-beta.6:408d10608f9591c24b4efee564954acd2c31b607597b580448597a2133a110a2|animedunya-local-beta:0.1.0-beta.9:8ed7a3b1cc53e7aca2f8b7faf485a854c1deb55a7352299d5f5f67e198e0f535",
+  "testingIdentity": "anizone-local-beta:0.1.0-beta.7:8e234f0068d8ed6cc895bd9b66ff5b79598bd6310e6ecb482794e6a96079ad6f|animedunya-local-beta:0.1.0-beta.10:0a5bc826221c615ffe7b60c5dad35ff64f2758effc27a80b3581b29b4fb9a36f",
   "artworkModules": [],
   "subtitleProviders": [],
   "metadataProviders": []
