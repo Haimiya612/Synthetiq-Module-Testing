@@ -3,12 +3,12 @@
   "repositoryId": "synthetiq-module-testing",
   "name": "Synthetiq Module Testing",
   "enabled": true,
-  "bundleVersion": 4,
-  "bundleFile": "bundles/Synthetiq-Module-Testing-Bundle-4.zip",
+  "bundleVersion": 5,
+  "bundleFile": "bundles/Synthetiq-Module-Testing-Bundle-5.zip",
   "minAppVersion": "9.0.112",
   "modules": [
     {
-      "file": "modules/anizone/anizone-0.1.0-beta.7.zip",
+      "file": "modules/anizone/anizone-0.1.0-beta.8.zip",
       "presentation": {
         "category": "Testing",
         "purpose": "V4 experimental anime candidate",
@@ -17,12 +17,12 @@
         "languages": []
       },
       "changelog": [
-        "Catalogue compatibility: documented response.body text fallback when existing text reader is absent or empty; missing artwork represented by an empty string. No redirect, endpoint or playback resolver changes.",
-        "Controlled offline tests passed; actual device and provider responses remain unverified. Only authorized media may be tested."
+        "Home reports bounded failure status/category without response bodies and preserves successful lanes. No new routes or automatic retries.",
+        "Controlled offline tests passed; actual device artwork, episode retrieval and native playback remain unverified. Only authorized media may be tested."
       ]
     },
     {
-      "file": "modules/animedunya/animedunya-0.1.0-beta.10.zip",
+      "file": "modules/animedunya/animedunya-0.1.0-beta.11.zip",
       "presentation": {
         "category": "Testing",
         "purpose": "V4 experimental anime candidate",
@@ -31,8 +31,8 @@
         "languages": []
       },
       "changelog": [
-        "Catalogue-only native JSON compatibility: documented body-reading redirect mode with strict known final-resource validation, same-response text fallback and empty artwork string. Existing HTML/media request handling remains no-follow.",
-        "Controlled offline tests passed; actual device and provider responses remain unverified. Only authorized media may be tested."
+        "Source-backed remaining popular grid; normalize actual same-origin relative or supplied image-optimizer URLs; use exact cached catalogue details on successful but empty/unreadable HTML only. Do not invent episode identities.",
+        "Controlled offline tests passed; actual device artwork, episode retrieval and native playback remain unverified. Only authorized media may be tested."
       ]
     }
   ],
