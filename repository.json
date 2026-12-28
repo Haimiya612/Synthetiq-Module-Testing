@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "synthetiq-module-testing",
+  "name": "Synthetiq Module Testing",
+  "enabled": false,
+  "publishedAtMs": 1798459621648,
+  "modules": []
+}
