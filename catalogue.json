@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "synthetiq-module-testing",
+  "name": "Synthetiq Module Testing",
+  "enabled": true,
+  "bundleVersion": 1,
+  "bundleFile": "bundles/Synthetiq-Module-Testing-Bundle-1.zip",
+  "minAppVersion": "9.0.112",
+  "modules": [
+    {
+      "file": "modules/anizone/anizone-0.1.0-beta.5.zip",
+      "presentation": {
+        "category": "Testing",
+        "purpose": "V4 experimental anime candidate",
+        "recommended": false
+      },
+      "changelog": "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+    },
+    {
+      "file": "modules/animedunya/animedunya-0.1.0-beta.7.zip",
+      "presentation": {
+        "category": "Testing",
+        "purpose": "V4 experimental anime candidate",
+        "recommended": false
+      },
+      "changelog": "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+    }
+  ],
+  "defaultModules": []
+}
