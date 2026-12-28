@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "synthetiq-module-testing",
+  "name": "Synthetiq Module Testing",
+  "enabled": false,
+  "publishedAtMs": 1798465200000,
+  "modules": [
+    {
+      "moduleId": "anizone-local-beta",
+      "moduleFamilyId": "anizone",
+      "moduleIdentity": "LOCAL-ANIZONE-PROTOTYPE",
+      "moduleIdentityNumber": 999999997,
+      "contentType": "video",
+      "version": "0.1.0-beta.5",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Module-Testing/main/modules/anizone/anizone-0.1.0-beta.5.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Module-Testing/main/modules/anizone/anizone-0.1.0-beta.5.zip",
+      "sha256": "1357262d6387924aad4d5847a79c58feda3832abfdf109ca27090030180bd662",
+      "signature": "",
+      "publishedAtMs": 1798465200000,
+      "changelog": "Private local prototype, registry assignment and device acceptance pending. Not for publication."
+    },
+    {
+      "moduleId": "animedunya-local-beta",
+      "moduleFamilyId": "animedunya",
+      "moduleIdentity": "LOCAL-ANIMEDUNYA-PROTOTYPE",
+      "moduleIdentityNumber": 999999996,
+      "contentType": "video",
+      "version": "0.1.0-beta.7",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Module-Testing/main/modules/animedunya/animedunya-0.1.0-beta.7.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Module-Testing/main/modules/animedunya/animedunya-0.1.0-beta.7.zip",
+      "sha256": "6e9a39e151851c81ea719e19c7fec2e74138dd1f95f1fd02ea34c4a96ba811ca",
+      "signature": "",
+      "publishedAtMs": 1798465200000,
+      "changelog": "Private local prototype, registry assignment and device acceptance pending. Not for publication."
+    }
+  ],
+  "signature": "",
+  "defaultModules": [],
+  "defaultModulesSignature": "",
+  "bundle": {
+    "version": 1,
+    "minAppVersion": "9.0.112",
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Module-Testing/main/qa/qa-bundle-1.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Module-Testing/main/qa/qa-bundle-1.zip",
+    "sha256": "9fad95e3852dee53cea72e429f540951ce338d12abef6735926f786c195f3611",
+    "signature": ""
+  },
+  "testingIdentity": "anizone-local-beta:0.1.0-beta.5:1357262d6387924aad4d5847a79c58feda3832abfdf109ca27090030180bd662|animedunya-local-beta:0.1.0-beta.7:6e9a39e151851c81ea719e19c7fec2e74138dd1f95f1fd02ea34c4a96ba811ca"
+}
