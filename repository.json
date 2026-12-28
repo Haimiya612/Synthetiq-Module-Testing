@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-module-testing",
   "name": "Synthetiq Module Testing",
   "enabled": true,
-  "publishedAtMs": 1798466888439,
+  "publishedAtMs": 1798467119703,
   "modules": [
     {
       "moduleId": "anizone-local-beta",
@@ -18,11 +18,15 @@
       "sha256": "1357262d6387924aad4d5847a79c58feda3832abfdf109ca27090030180bd662",
       "signature": "",
       "publishedAtMs": 1798466888439,
-      "changelog": "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation.",
+      "changelog": [
+        "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+      ],
       "presentation": {
         "category": "Testing",
         "purpose": "V4 experimental anime candidate",
-        "recommended": false
+        "recommended": false,
+        "language": "Unverified",
+        "languages": []
       }
     },
     {
@@ -38,16 +42,20 @@
       "sha256": "6e9a39e151851c81ea719e19c7fec2e74138dd1f95f1fd02ea34c4a96ba811ca",
       "signature": "",
       "publishedAtMs": 1798466888439,
-      "changelog": "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation.",
+      "changelog": [
+        "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+      ],
       "presentation": {
         "category": "Testing",
         "purpose": "V4 experimental anime candidate",
-        "recommended": false
+        "recommended": false,
+        "language": "Unverified",
+        "languages": []
       }
     }
   ],
   "signature": "",
-  "defaultModules": [],
+  "defaultModules": {},
   "defaultModulesSignature": "",
   "bundle": {
     "version": 1,
@@ -57,5 +65,8 @@
     "sha256": "9fad95e3852dee53cea72e429f540951ce338d12abef6735926f786c195f3611",
     "signature": ""
   },
-  "testingIdentity": "anizone-local-beta:0.1.0-beta.5:1357262d6387924aad4d5847a79c58feda3832abfdf109ca27090030180bd662|animedunya-local-beta:0.1.0-beta.7:6e9a39e151851c81ea719e19c7fec2e74138dd1f95f1fd02ea34c4a96ba811ca"
+  "testingIdentity": "anizone-local-beta:0.1.0-beta.5:1357262d6387924aad4d5847a79c58feda3832abfdf109ca27090030180bd662|animedunya-local-beta:0.1.0-beta.7:6e9a39e151851c81ea719e19c7fec2e74138dd1f95f1fd02ea34c4a96ba811ca",
+  "artworkModules": [],
+  "subtitleProviders": [],
+  "metadataProviders": []
 }

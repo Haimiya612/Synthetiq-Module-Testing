@@ -12,19 +12,27 @@
       "presentation": {
         "category": "Testing",
         "purpose": "V4 experimental anime candidate",
-        "recommended": false
+        "recommended": false,
+        "language": "Unverified",
+        "languages": []
       },
-      "changelog": "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+      "changelog": [
+        "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+      ]
     },
     {
       "file": "modules/animedunya/animedunya-0.1.0-beta.7.zip",
       "presentation": {
         "category": "Testing",
         "purpose": "V4 experimental anime candidate",
-        "recommended": false
+        "recommended": false,
+        "language": "Unverified",
+        "languages": []
       },
-      "changelog": "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+      "changelog": [
+        "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+      ]
     }
   ],
-  "defaultModules": []
+  "defaultModules": {}
 }
