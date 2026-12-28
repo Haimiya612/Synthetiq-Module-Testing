@@ -3,12 +3,12 @@
   "repositoryId": "synthetiq-module-testing",
   "name": "Synthetiq Module Testing",
   "enabled": true,
-  "bundleVersion": 1,
-  "bundleFile": "bundles/Synthetiq-Module-Testing-Bundle-1.zip",
+  "bundleVersion": 2,
+  "bundleFile": "bundles/Synthetiq-Module-Testing-Bundle-2.zip",
   "minAppVersion": "9.0.112",
   "modules": [
     {
-      "file": "modules/anizone/anizone-0.1.0-beta.5.zip",
+      "file": "modules/anizone/anizone-0.1.0-beta.6.zip",
       "presentation": {
         "category": "Testing",
         "purpose": "V4 experimental anime candidate",
@@ -17,11 +17,12 @@
         "languages": []
       },
       "changelog": [
-        "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+        "Home: independent feed failures no longer blank other successful lanes; preview bounded to declared cap, native feed navigation retained.",
+        "Static and mocked tests passed; actual iOS import and native playback remain unverified. Only authorized media may be tested."
       ]
     },
     {
-      "file": "modules/animedunya/animedunya-0.1.0-beta.7.zip",
+      "file": "modules/animedunya/animedunya-0.1.0-beta.8.zip",
       "presentation": {
         "category": "Testing",
         "purpose": "V4 experimental anime candidate",
@@ -30,7 +31,8 @@
         "languages": []
       },
       "changelog": [
-        "Opt-in community test of original V4 candidate. Owner-authorized integration testing only. Native import and playback not yet verified; provisional local module identity, not an official allocation."
+        "Home/search metadata: strict same-origin plain-JavaScript URL fallback; independent Home feeds no longer blank all successful lanes.",
+        "Static and mocked tests passed; actual iOS import and native playback remain unverified. Only authorized media may be tested."
       ]
     }
   ],
